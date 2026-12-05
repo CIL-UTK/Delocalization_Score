@@ -167,7 +167,7 @@ Delocalization_Score/
 
 The dataset (22 MALDI-MSI samples + H&E images) is hosted externally due to file size.
 
-**[Download Dataset (SharePoint)](https://liveutk-my.sharepoint.com/:f:/g/personal/ajarrah1_vols_utk_edu/EqUysi_9h2BOnOSajIEcq64BhPRXaRExNfXPcdQ12BxlRg?e=wpZNMZ)**
+**[Download Dataset (SharePoint)](https://liveutk.sharepoint.com/:f:/s/ut_CrouchImagingLab/IgCCd4cr4ZCSTo59ZtlQ7XaaAV0kaPNiLZCQmVqOUY6zFkw?e=dV3UMU)**
 
 Password:
 data@CIL-UTK
